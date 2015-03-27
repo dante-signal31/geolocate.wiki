@@ -40,14 +40,14 @@ If you are a hardened python programmer the method should be familiar to you:
 
 2. Activate your virtual environment.
 
-3. Clone Mercurial geolocate repository inside your python virtual environment.
+3. Clone GitHub geolocate repository inside your python virtual environment.
    If you don't know how to play with Mercurial and Bitbucket repositories, please
-   refer to this `Mercurial tutorial <http://danteslab-eng.blogspot.com.es/2014/01/keep-your-code-safe-mercurial-tutorial.html>`_.
+   refer to this `Git tutorial <https://help.github.com/articles/fork-a-repo/>`_.
    Your final command should look like this:
 
  .. sourcecode:: bash
 
-  $ hg clone https://dante_signal31@bitbucket.org/dante_signal31/geolocate
+  $ git clone https://github.com/dante-signal31/geolocate.git
 
 4. Get into geolocate folder (where REQUIREMENTS.txt is) and install geolocate
    python package dependencies:
@@ -65,7 +65,7 @@ If you are a hardened python programmer the method should be familiar to you:
   $ ./run_tests.py
 
 If you have an improvement over geolocate existing source code you can include
-it in source code main branch with a "pull request" with `Bitbucket <http://www.bitbucket.org>`_.
+it in source code main branch with a "pull request" with `GitHub <https://github.com/>`_.
 I will review your code and include it main code. If you want to know which
 criteria I'm going to apply to decide whether apply your code or not, please
 refer to `Contributions page <Contributions>`_.
