@@ -41,7 +41,7 @@ If you are a hardened python programmer the method should be familiar to you:
 2. Activate your virtual environment.
 
 3. Clone GitHub geolocate repository inside your python virtual environment.
-   If you don't know how to play with Mercurial and Bitbucket repositories, please
+   If you don't know how to play with Git and GitHub repositories, please
    refer to this `Git tutorial <https://help.github.com/articles/fork-a-repo/>`_.
    Your final command should look like this:
 
