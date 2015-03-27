@@ -49,5 +49,5 @@ Paypal**: |Donate|
 :Author: Dante Signal31
 :e-mail: dante.signal31@gmail.com
 
-.. |Donate| image:: images/btn_donateCC_LG.gif
+.. |Donate| image:: https://github.com/dante-signal31/geolocate/wiki/images/btn_donateCC_LG.gif
             :target: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=dante%2esignal31%40gmail%2ecom&lc=ES&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
