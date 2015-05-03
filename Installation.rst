@@ -4,19 +4,6 @@ Installation
 Geolocate is programmed with Python 3.4, running it with any previous version
 may not work completely or anything at all.
 
-There are few ways to install geolocate in your system, but before any of them
-you have to check your system has some application geolocate depends on:
-
-- **Gunzip**: It's a file decompressor for .gz files. It's used to open database
-  files downloaded from Maxmind's website. I plan to remove this dependency using
-  python libraries, but until that happens you should check your system has gunzip
-  tool installed. *HINT:* Try "gunzip -h" in your console to see if you already
-  have it installed.
-
-Geolocate roadmap has including built-in features to make these dependencies
-not necessary, but until that happens you should check these programs are
-installed in your system prior to use geolocate.
-
 The way you install geolocate depends on what you want to do with it and your
 profile as programmer or general user.
 
