@@ -1,5 +1,5 @@
 =========
-geolocate
+Geolocate
 =========
 This program accepts any text and searchs inside every IP address. With
 each of those IP addresses, geolocate queries `Maxmind GeoIP database <http://www.maxmind.com>`_
