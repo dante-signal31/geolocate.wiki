@@ -7,6 +7,18 @@ may not work completely or anything at all.
 The way you install geolocate depends on what you want to do with it and your
 profile as programmer or general user.
 
+Prerequisites
+-------------
+Many geolocate dependencies must be compiled when they are installed from PyPI. Besides, geolocate stores Maxmind license key stored in system keyring so that key ring should be already working.
+
+To be sure geolocate finds its dependencies you have to meet two requisites:
+
+*  **Run geolocate from a desktop console session**. This is needed because keyring will display a X11 password window the first time you access keyring to get password needed to open it. As far as I now geolocate won't work in a purely console session.
+*  **Have system dependencies installed**: In Ubuntu you should run this command to install needed dependencies:
+
+ .. sourcecode:: bash
+
+  $ sudo aptitude install python3-dev libssl-dev pkg-config libdbus-glib-1-dev gnome-keyring libssl1.0.0 python3-dbus
 
 The geolocate developer's way
 -----------------------------
