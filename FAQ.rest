@@ -48,3 +48,5 @@ This error is due geolocate is not being able to access to system keyring to sea
 .. sourcecode:: bash
     
     $ sudo aptitude install gnome-keyring python3-dbus
+
+Back to `Home page. <Home>`_
