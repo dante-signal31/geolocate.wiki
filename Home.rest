@@ -41,6 +41,7 @@ For further information about how to use geolocate, please refer to next section
 * `Usage <Usage>`_
 * `Recommendations <Recommendations>`_
 * `Contributions <Contributions>`_
+* `Frequently Asked Questions (FAQ) <FAQ>`_
 
 If you find geolocate useful, would like a new feature or improvement, or just
 want to support geolocate development, you may consider a **donation through
