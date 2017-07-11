@@ -41,3 +41,10 @@ Yet another unmet dependency. You should install *libdbus-glib-1-dev* package:
     
     $ sudo aptitude install libdbus-glib-1-dev
 
+When I try to run geolocate I get this error "RuntimeError: No recommended backend was available." mixed with mode verbosy stuff
+-------------------------------------------------------------------------------------------------------------
+This error is due geolocate is not being able to access to system keyring to search for webservice credentials. This is likely because you have not *keyring* and *python3-dbus* packages installed in your system. To install it just type:
+
+.. sourcecode:: bash
+    
+    $ sudo aptitude install gnome-keyring python3-dbus
