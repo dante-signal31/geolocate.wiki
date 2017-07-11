@@ -1,0 +1,43 @@
+Frequently Asked Questions
+==========================
+
+When I try to install pip package I get a "command 'x86_64-linux-gnu-gcc' failed with exit status 1" error after some verbose output
+------------------------------------------------------------------------------------------------------------------
+Like many other pip packages, Geolocate package needs to compile some of its dependencies. To do so, make sure your system has *python3-dev* package installed. In Ubuntu just type:
+
+.. sourcecode:: bash
+    
+    $ sudo aptitude install python3-dev
+
+When I try to install pip package I get a "no acceptable C compiler found in $PATH" error after some verbose output
+------------------------------------------------------------------------------------------------------------
+This is similar to previous one. You should have installed *build-essential* package:
+
+.. sourcecode:: bash
+    
+    $ sudo aptitude install build-essential
+
+When I try to install pip package I get a "fatal error: openssl/opensslv.h: No such file or directory" error after some verbose output
+------------------------------------------------------------------------------------------------------------
+Another unmet dependency, like the previous one. Install *libssl-dev* package:
+
+.. sourcecode:: bash
+    
+    $ sudo aptitude install libssl-dev
+
+When I try to install pip package I get an error "error: The pkg-config script could not be found or is too old." mixed with more verbosy stuff
+-----------------------------------------------------------------------------------------------------------
+Yet another unmet dependency. You should install *pkg-config* package:
+
+.. sourcecode:: bash
+    
+    $ sudo aptitude install pkg-config
+
+When I try to install pip package I get an error "configure: error: Package requirements (dbus-1 >= 1.6) were not met" mixed with more verbosy stuff
+-----------------------------------------------------------------------------------------------------------
+Yet another unmet dependency. You should install *libdbus-glib-1-dev* package:
+
+.. sourcecode:: bash
+    
+    $ sudo aptitude install libdbus-glib-1-dev
+
