@@ -145,25 +145,33 @@ you'll have to relogin in your linux session to make changes to be propagated.
 From that point on you can include geolocate modules as libraries in your code
 with just an import.
 
-
 The final user way
 ------------------
-
-*This method is not available. I'm still working on it.*
 
 This method is for the user that just want to use geolocate from the command line
 to get geolocation data for IP addresses.
 
-If you are in a Debian/Ubuntu linux system you have geolocate in main distribution
-repositories. Say you use aptitude as your package management tool, then you just
-should do to install geolocate:
+You can download a deb package from releases section of `geolocate <https://github.com/dante-signal31/geolocate/releases>`_ GitHub page. To install it locally resolving dependencies type:
 
 .. sourcecode:: bash
 
- $ sudo aptitude install geolocate
+  $ sudo apt-get update
+  $ sudo dpkg -i <geolocate_deb_package>.deb
+  $ sudo apt-get -f install
+
+Alternatively, you can configure geolocate's apt repository and download package from there. This is the preferred way of installation because using apt repository has the benefit of continuous updates so you have not to check geolocate website to get updates. To configure geolocate's apt repository and install from there, type:
+
+.. sourcecode:: bash
+
+  $ sudo apt-get update
+  $ sudo apt-get install apt-transport-https
+  $ sudo echo "deb [trusted=yes] https://dl.bintray.com/dante-signal31/deb generic main" | sudo tee -a /etc/apt/sources.list
+  $ sudo apt-key adv --keyserver pgp.mit.edu --recv-keys 379CE192D401AB61
+  $ sudo apt-get update
+  $ sudo apt-get install geolocate
 
 From that point on you can call geolocate from command line, just call it with
-"--help" parameter o refer to `usage page <Usage>`_ to learn how to use it.
+"--help" parameter or refer to `usage page <Usage>`_ to learn how to use it.
 
 
 Back to `Home page. <Home>`_
