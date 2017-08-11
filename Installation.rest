@@ -18,7 +18,7 @@ To be sure geolocate finds its dependencies you have to meet two requisites:
 
  .. sourcecode:: bash
 
-  $ sudo aptitude install python3-dev build-essential libssl-dev pkg-config libdbus-glib-1-dev gnome-keyring libssl1.0.0 python3-dbus
+  $ sudo aptitude install python3 libssl1.0.0 python3-dbus gnome-keyring libdbus-1-dev libdbus-glib-1-dev
 
 The geolocate developer's way
 -----------------------------
